@@ -126,3 +126,10 @@ main { max-width: var(--max); margin: 0 auto; padding: 8px 24px 64px; }
 .legal p, .legal li, .doc p, .doc li { overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
 @media (forced-colors: active) { .card, .contact-strip, .contact-box, .status { border: 1px solid CanvasText; } }
+
+.social { margin: 14px 0 4px; }
+.fb-link { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--text); font-weight: 600; text-decoration: none; }
+.fb-link span { text-decoration: underline; text-underline-offset: 3px; }
+.fb-icon { flex: none; display: block; border-radius: 50%; }
+.site-footer .fb-link { color: var(--text); padding: 0; font-size: 0.9375rem; }
+@media (forced-colors: active) { .fb-icon { forced-color-adjust: none; } }
